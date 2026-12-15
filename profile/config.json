@@ -1,0 +1,74 @@
+{
+  "username": "RahimjonovBoburjon",
+  "name": "BOBURJON",
+  "fullName": "Boburjon Rahimjonov",
+  "role": "Head Full Stack Engineer",
+  "location": "Tashkent, Uzbekistan",
+  "palette": "green",
+  "motion": "loop",
+  "avatar": {
+    "file": "avatar.jpg",
+    "mode": "mosaic",
+    "size": 68,
+    "crop": null
+  },
+  "about": [
+    { "message": "feat: building Forcera, an AI-powered productivity platform", "date": "now" },
+    { "message": "learn: advanced full-stack development techniques", "date": "this week" },
+    { "message": "collab: open to Vue.js and AI-powered projects", "date": "always" },
+    { "message": "release: multi-agent-coordination plugin for Claude Code", "date": "May 2026" },
+    { "message": "fix: retired \"D4rkB055\" from Counter-Strike (mostly)", "date": "long ago" },
+    { "message": "init: first commit on GitHub", "date": "Aug 2022" }
+  ],
+  "stack": [
+    { "name": "Vue.js", "icon": "vuedotjs" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Nginx", "icon": "nginx" },
+    { "name": "Socket.io", "icon": "socketdotio" },
+    { "name": "Actions", "icon": "githubactions" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Claude", "icon": "claude" }
+  ],
+  "stats": ["commits", "prs", "contributions", "stars", "repos"],
+  "hideLanguages": ["HTML", "CSS", "SCSS"],
+  "projects": [
+    {
+      "repo": "multi-agent-coordination",
+      "description": "Run several Claude Code terminals on one project: file locks, a shared kanban and a planner gate.",
+      "language": "Shell",
+      "tags": ["claude-code", "plugin", "agents"]
+    },
+    {
+      "repo": "Dark-Empire-Mafia",
+      "description": "A real-time multiplayer Mafia party game for the web, with roles, voting and live chat.",
+      "language": "Vue",
+      "tags": ["vue", "firebase", "socket.io"]
+    },
+    {
+      "repo": "Ai-Blog-Generator",
+      "description": "Type a topic and get a full blog post: a Vue 3 app on top of the OpenAI API.",
+      "language": "Vue",
+      "tags": ["vue", "openai", "tailwind"]
+    },
+    {
+      "repo": "portfolio-website",
+      "description": "My personal portfolio, built with Vue 3, Vite and Tailwind CSS and live on Vercel.",
+      "language": "Vue",
+      "tags": ["vue", "vite", "tailwind"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "handle": "@RahimjonovBoburjon", "url": "https://github.com/RahimjonovBoburjon", "icon": "github" },
+    { "label": "Portfolio", "handle": "rahimjonovboburjon", "url": "https://rahimjonovboburjon.vercel.app", "icon": "web" },
+    { "label": "X", "handle": "@justc0der", "url": "https://x.com/justc0der", "icon": "x" }
+  ]
+}
