@@ -434,9 +434,13 @@ const picture = (item, src) =>
     ? `<img src="${src(item.id)}" alt="${esc(alts[item.id])}" width="${item.width}">`
     : `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${item.id}-dark.svg">` +
       `<img src="profile/cards/${item.id}-light.svg" alt="${esc(alts[item.id])}" width="${item.width}"></picture>`;
+// GitHub wraps every image that is not already in a link with a link to the image
+// file, so clicking a card would open the bare SVG in a new tab. Cards without
+// their own link point at the profile instead.
+const profileUrl = `https://github.com/${cfg.username}`;
 const block = (src) =>
   rows
-    .map((r) => `<p align="center">\n${r.map((it) => (it.href ? `<a href="${it.href}">${picture(it, src)}</a>` : picture(it, src))).join('\n')}\n</p>`)
+    .map((r) => `<p align="center">\n${r.map((it) => `<a href="${it.href ?? profileUrl}">${picture(it, src)}</a>`).join('\n')}\n</p>`)
     .join('\n\n');
 
 await writeFile(
