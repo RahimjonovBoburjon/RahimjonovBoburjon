@@ -392,7 +392,7 @@ function footer() {
   for (let i = 0; i < N; i++) c.rect(40 + i * 26, 128, 20, 20, `l${1 + Math.floor((i / N) * 4)}`, { rx: 4, anim: 'p', delay: 0.6 + i * 0.045 });
   c.text(1240, 145, '100%', { size: 20, weight: 700, anchor: 'end', anim: 'r', delay: 0.6 + N * 0.045 + 0.1 });
   c.text(40, 196, 'Everything up-to-date', { size: 22, weight: 700, cls: 'ac', anim: 'r', delay: 2.6 });
-  c.text(1240, 196, 'thanks for stopping by', { size: 18, cls: 't2', anchor: 'end', anim: 'r', delay: 2.7 });
+  c.text(1240, 196, `© ${new Date().getUTCFullYear()} ${cfg.fullName}`, { size: 18, cls: 't2', anchor: 'end', anim: 'r', delay: 2.7 });
   return c;
 }
 
