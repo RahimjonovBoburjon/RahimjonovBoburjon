@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 152 commits, 91 PRs, 9420 contribs, 113 stars, 65 repos" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Top languages: JavaScript 53%, Vue 41%, TypeScript 4%, Less 1%, Other 1%" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 153 commits, 91 PRs, 9424 contribs, 113 stars, 65 repos" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Top languages: JavaScript 55%, Vue 39%, TypeScript 4%, Less 1%, Other 1%" width="49%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="9420 contributions in the last year. Current streak 2 days, longest streak 104 days." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="9424 contributions in the last year. Current streak 2 days, longest streak 104 days." width="100%"></picture>
 </p>
 
 <p align="center">
