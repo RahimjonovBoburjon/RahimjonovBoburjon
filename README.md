@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/RahimjonovBoburjon"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 155 commits, 91 PRs, 9608 contribs, 113 stars, 65 repos" width="49%"></picture></a>
+<a href="https://github.com/RahimjonovBoburjon"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 155 commits, 91 PRs, 9635 contribs, 113 stars, 65 repos" width="49%"></picture></a>
 <a href="https://github.com/RahimjonovBoburjon"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Top languages: JavaScript 55%, Vue 39%, TypeScript 4%, Less 1%, Other 1%" width="49%"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/RahimjonovBoburjon"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="9608 contributions in the last year. Current streak 53 days, longest streak 104 days." width="100%"></picture></a>
+<a href="https://github.com/RahimjonovBoburjon"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="9635 contributions in the last year. Current streak 54 days, longest streak 104 days." width="100%"></picture></a>
 </p>
 
 <p align="center">
